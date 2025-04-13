@@ -6,8 +6,7 @@
 ![ER Diagram](./diagrams/er_diagram.png)
 
 ## SQL-скрипт
-Полный скрипт для создания и наполнения базы данных находится в файле [-- Создание таблиц
-CREATE TABLE country (
+Полный скрипт для создания и наполнения базы данных находится в файле [CREATE TABLE country (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     name VARCHAR(100) NOT NULL,
     capital VARCHAR(100),
