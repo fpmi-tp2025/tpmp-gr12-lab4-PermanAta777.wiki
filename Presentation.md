@@ -7,4 +7,6 @@
   - База данных SQLite (`countries.db`).
   - Исходный код на C в папке `src/`.
   - UML-диаграммы в папке `diagrams/`.
+- **Слайды**: [Презентация CountryApp (PDF)](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-PermanAta777/blob/main/CountryApp_Presentation.pdf)
+
 
